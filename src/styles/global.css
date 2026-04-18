@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream-50: #fdfbf6;
+  --color-cream-100: #fbf7f0;
+  --color-cream-200: #f5ede0;
+  --color-cream-300: #ece1ce;
+
+  --color-purple-50: #f6f2ff;
+  --color-purple-100: #ebe2ff;
+  --color-purple-200: #d6c5ff;
+  --color-purple-300: #b79dff;
+  --color-purple-400: #9775fb;
+  --color-purple-500: #7c53ef;
+  --color-purple-600: #6d28d9;
+  --color-purple-700: #5b1fb3;
+  --color-purple-800: #44188a;
+  --color-purple-900: #2c0f5e;
+
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html, body {
+  background: var(--color-cream-100);
+  color: #2d1b47;
+  font-family: var(--font-body);
+  font-feature-settings: "ss01", "cv11";
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.gradient-bloom {
+  background: radial-gradient(60% 60% at 50% 30%, #ebe2ff 0%, #fbf7f0 60%, #fbf7f0 100%);
+}
+
+.orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(60px);
+  opacity: 0.55;
+  pointer-events: none;
+}
